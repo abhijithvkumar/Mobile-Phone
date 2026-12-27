@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Phone</title>
+
+    <link rel="icon" href="./images/Favicon.png" />
+    <!-- Old bootstrap link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+    <!-- Bootstrap Cdn Link -->
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    /> -->
+    <!-- Tailwind CSS Link -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <!-- Fontawesome CDN link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <!-- <img class="logo" src="./images/Logo.png" alt="No Image" /> -->
+       <h2 class="ms-5">Mobile</h2>
+       <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav me-3 mb-2 mb-lg-0 gap-4 fw-medium fs-5">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#products">PRODUCTS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#about">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#contact">CONTACT</a>
+        </li>
+        <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Home</a></li>
+            <li><a class="dropdown-item" href="#">Products</a></li>
+            <li><a class="dropdown-item" href="#">About</a></li>
+            <li><a class="dropdown-item" href="#">Contact</a></li>
+            <li><hr class="dropdown-divider"></li>
+          </ul>
+        </li> -->
+        <!-- <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li> -->
+      </ul>
+      <!-- <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form> -->
+    </div>
+  </div>
+</nav>
+      <!-- <ul class="navlinks">
+        <li class="link"><a class="links" href="#home">Home</a></li>
+        <li class="link"><a class="links" href="#products">Products</a></li>
+        <li class="link"><a class="links" href="#about">About</a></li>
+        <li class="link"><a class="links" href="#contact">Contact</a></li>
+      </ul> -->
+    </nav>
+    <section id="home" class="homesec">
+      <h1 class="herohd">Discover the Future of Smartphones.</h1>
+      <div class="heroImgs">
+        <img class="heroImg" src="./images/heroImg.png" alt="No Image" />
+        <img class="heroImg" src="./images/heroImg2.png" alt="No Image" />
+        <img class="heroImg" src="./images/heroImg3.png" alt="No Image" />
+      </div>
+
+      <p class="heropara">
+        Discover the latest smartphones designed to match your lifestyle.
+        Experience powerful performance, stunning cameras, and innovative
+        features in every device. Find your perfect smartphone and take your
+        digital experience to the next level.
+      </p>
+      <button type="button" class="butn btn btn-outline-primary">
+        Shop Now
+      </button>
+    </section>
+    <section id="products" class="products">
+      <h1 class="prodhead">Our Products</h1>
+      <div class="ProductContainer">
+        <div class="product">
+          <img class="prodimg" src="./images/Iphone18pro.png" alt="No image" />
+          <h3>IPhone 18 Pro</h3>
+          <h4>IPhone</h4>
+          <p>$25000</p>
+          <!-- <button class="prodBtn btn-outline theme-accent">View Details</button> -->
+
+          <!-- Modal -->
+          
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#iphoneModal"
+          >
+            View Details
+          </button>
+          <div
+            class="modal fade"
+            id="iphoneModal"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+            tabindex="-1"
+            aria-labelledby="staticBackdropLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <!-- <h1 class="modal-title fs-5" id="staticBackdropLabel">
+                   IPhone 18 Pro
+                  </h1> -->
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body d-flex justify-content-center">
+                  <img class="w-75 h-75" src="./images/Iphone18pro.png" alt="" />
+                </div>
+                <div class="modal-body">
+                  <h2 class="fw-medium fs-4">IPhone 18Pro</h2>
+                  <p class="fw-medium m-0">$25000</p>
+                  <p class="fw-medium m-0">Storage - 1TB</p>
+                  <p class="fw-medium m-0">RAM - 12GB of LPDDR5X RAM</p>
+                  <p class="mx-4 my-2">
+                    The iPhone 18 Pro (released September 2026) is Apple’s
+                    compact flagship smartphone powered by the 2nm A20 Pro chip
+                    and featuring a variable-aperture 48MP camera system.
+                  </p>
+
+                  <!-- <button type="button" class="btn btn-primary">
+                    Understood
+                  </button> -->
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="prodimg" src="./images/googlepixel.png" alt="No image" />
+          <h3>Google Pixel</h3>
+          <h4>Google</h4>
+          <p>$34000</p>
+          <!-- Modal -->
+          
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#pixelModal"
+          >
+            View Details
+          </button>
+          <div
+            class="modal fade"
+            id="pixelModal"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+            tabindex="-1"
+            aria-labelledby="staticBackdropLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <!-- <h1 class="modal-title fs-5" id="staticBackdropLabel">
+                   IPhone 18 Pro
+                  </h1> -->
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body d-flex justify-content-center">
+                  <img class="w-75 h-75" src="./images/googlepixel.png" alt="" />
+                </div>
+                <div class="modal-body">
+                  <h2 class="fw-medium fs-4">Google Pixel</h2>
+                  <p class="fw-medium m-0">$34000</p>
+                  <p class="fw-medium m-0">Storage - 256B</p>
+                  <p class="fw-medium m-0">RAM - 12GB RAM</p>
+                  <p class="mx-4 my-2">
+                    The Google Pixel (released September 2026) is Google
+                    compact flagship smartphone powered by the 2nm A20 Pro chip
+                    and featuring a variable-aperture 48MP camera system.
+                  </p>
+
+                  <!-- <button type="button" class="btn btn-primary">
+                    Understood
+                  </button> -->
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="prodimg" src="/images/Oneplus.png" alt="No image" />
+          <h3>One Plus</h3>
+          <h4>One</h4>
+          <p>$32000</p>
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#oneplusModal"
+          >
+            View Details
+          </button>
+          <div
+            class="modal fade"
+            id="oneplusModal"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+            tabindex="-1"
+            aria-labelledby="staticBackdropLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <!-- <h1 class="modal-title fs-5" id="staticBackdropLabel">
+                   IPhone 18 Pro
+                  </h1> -->
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body d-flex justify-content-center">
+                  <img class="w-75 h-75" src="./images/Oneplus.png" alt="" />
+                </div>
+                <div class="modal-body">
+                  <h2 class="fw-medium fs-4">One Plus</h2>
+                  <p class="fw-medium m-0">$32000</p>
+                  <p class="fw-medium m-0">Storage - 250B</p>
+                  <p class="fw-medium m-0">RAM - 12GB RAM</p>
+                  <p class="mx-4 my-2">
+                    The One Plus (released September 2026) is Google
+                    compact flagship smartphone powered by the 2nm A20 Pro chip
+                    and featuring a variable-aperture 48MP camera system.
+                  </p>
+
+                  <!-- <button type="button" class="btn btn-primary">
+                    Understood
+                  </button> -->
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product">
+          <img class="prodimg" src="./images/realme.png" alt="No image" />
+          <h3>RealMe 8Pro</h3>
+          <h4>RealMe</h4>
+          <p>$38000</p>
+           <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#realmeModal"
+          >
+            View Details
+          </button>
+          <div
+            class="modal fade"
+            id="realmeModal"
+            data-bs-backdrop="static"
+            data-bs-keyboard="false"
+            tabindex="-1"
+            aria-labelledby="staticBackdropLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <!-- <h1 class="modal-title fs-5" id="staticBackdropLabel">
+                   IPhone 18 Pro
+                  </h1> -->
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body d-flex justify-content-center">
+                  <img class="w-75 h-75" src="./images/realme.png" alt="" />
+                </div>
+                <div class="modal-body">
+                  <h2 class="fw-medium fs-4">RealMe 8Pro</h2>
+                  <p class="fw-medium m-0">$38000</p>
+                  <p class="fw-medium m-0">Storage - 250B</p>
+                  <p class="fw-medium m-0">RAM - 12GB RAM</p>
+                  <p class="mx-4 my-2">
+                    The RealMe 8Pro (released September 2026) is Google
+                    compact flagship smartphone powered by the 2nm A20 Pro chip
+                    and featuring a variable-aperture 48MP camera system.
+                  </p>
+
+                  <!-- <button type="button" class="btn btn-primary">
+                    Understood
+                  </button> -->
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about">
+      <div class="aboutdv">
+        <h1>About us</h1>
+        <p> We bring together the latest smartphones, genuine accessories, and transparent pricing in one easy place. Every device is verified for quality, backed by clear warranty support, and delivered straight to your door without the showroom hassle.</p>
+      </div>
+    </section>
+    <section id="contact" class="contactsection">
+        <div class="ctcts">
+         <div class="cpnydtls">
+           <h1>Contact Us</h1>
+           <i class="fa-brands fa-facebook"></i>
+           <i class="fa-brands fa-linkedin"></i>
+           <i class="fa-brands fa-x-twitter"></i>
+           <div>
+            <p>Have any questions? Feel free to contact us.</p>
+            <h6>Email - abhi123@gmail.com</h6>
+            <h6>Phone number - 9876543210</h6>
+           </div>
+          </div>
+        
+        <div class="formsec">
+          <form class="formtag"  action="">
+             <div class="formcontact">
+                  <label for="name">Name</label>
+                  <input id="name" type="text">
+             </div>
+              <div class="formcontact">
+                  <label for="email">Email</label>
+                  <input id="email" type="email">
+              </div>
+              <div class="formcontact">
+                  <label for="phone">Phone</label>
+                  <input id="phone" type="tel">
+              </div>
+             <div class="formcontact">
+                  <label for="">Message</label>
+                  <textarea rows="4" cols="25" name="" id=""></textarea>
+             </div>
+             <button class="sbmt btn btn-secondary" type="submit">Submit</button>
+             
+          </form>
+        </div>
+        </div>
+    </section>
+    <footer>
+         <p class="footer">&copy; Designed by Nov 26 Abhi All rights reserved</p>
+    </footer>
+  
+  </body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</html>
